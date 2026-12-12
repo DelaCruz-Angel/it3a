@@ -4,6 +4,7 @@
     <a href="request.php">Request a Pass</a> |
     <a href="active.php">Active Passes</a> |
     <a href="passes.php">Passes</a> |
-    <a href="students.php">Students</a>
+    <a href="students.php">Students |</a>
+    <a href="logout.php">Logout</a>
 </p>
 <hr>
